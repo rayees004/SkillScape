@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -13,24 +13,180 @@
 <body>
 
   <!-- Site Header -->
+  <div class="announcement-bar" role="region" aria-label="Announcements">
+    <div class="announcement-inner">
+      <div class="announcement-track-wrap">
+        <div class="announcement-marquee">
+          <span class="announcement-item"><span class="announcement-dot"></span>Admissions Open for November Cohorts &mdash; Online, Offline &amp; Hybrid Batches</span>
+          <span class="announcement-item"><span class="announcement-dot"></span>BE INDUSTRY READY! Practical Training in AEC, BIM, Cybersecurity, AR/VR &amp; B.Tech Software</span>
+          <span class="announcement-item"><span class="announcement-dot"></span>Curated Study Program (CSP) &amp; Corporate Training Program (CTP) Registrations Open</span>
+          <span class="announcement-item"><span class="announcement-dot"></span>100% Hands-On Portfolio Projects + Dedicated Career &amp; Placement Support</span>
+          <!-- Duplicated for seamless marquee loop -->
+          <span class="announcement-item"><span class="announcement-dot"></span>Admissions Open for November Cohorts &mdash; Online, Offline &amp; Hybrid Batches</span>
+          <span class="announcement-item"><span class="announcement-dot"></span>BE INDUSTRY READY! Practical Training in AEC, BIM, Cybersecurity, AR/VR &amp; B.Tech Software</span>
+          <span class="announcement-item"><span class="announcement-dot"></span>Curated Study Program (CSP) &amp; Corporate Training Program (CTP) Registrations Open</span>
+          <span class="announcement-item"><span class="announcement-dot"></span>100% Hands-On Portfolio Projects + Dedicated Career &amp; Placement Support</span>
+        </div>
+      </div>
+      <a href="courses.html" class="announcement-cta">Explore Courses &rarr;</a>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       Header & Navigation
+       ======================================================================== -->
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
-      <a href="index.html" class="brand-logo-link">
-        <img src="images/Logo%20Landscape%20white.png" alt="SKILLSCAPE Logo" class="brand-logo-img">
+      <a href="index.html" class="brand-logo-link" aria-label="SKILLSCAPE Homepage">
+        <img src="images/Logo%20Landscape%20white.png" alt="SKILLSCAPE Logo - Learn. Build. Grow." class="brand-logo-img">
       </a>
-      <nav class="nav-desktop">
-        <a href="explore.html" class="nav-link">Explore</a>
-        <a href="courses.html" class="nav-link">Courses</a>
-        <a href="career-paths.html" class="nav-link active">Career Paths</a>
-        <a href="workshops-events.html" class="nav-link">Workshops &amp; Events</a>
-        <a href="student-achievements.html" class="nav-link">Student Achievements</a>
-        <a href="resources.html" class="nav-link">Resources</a>
-        <a href="about.html" class="nav-link">About</a>
-        <a href="for-organizations.html" class="nav-link">For Organizations</a>
+
+      <!-- Desktop Nav (Single Horizontal Line) -->
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <div class="nav-item">
+          <a href="index.html" class="nav-link">Home</a>
+        </div>
+
+        <div class="nav-item nav-item-dropdown">
+          <a href="about.html" class="nav-link" aria-haspopup="true">
+            About Us
+            <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </a>
+          <div class="nav-dropdown-menu">
+            <a href="about.html#introduction" class="dropdown-link">
+              <span class="dropdown-link-title">Introduction</span>
+              <span class="dropdown-link-sub">Who we are &amp; our learning philosophy</span>
+            </a>
+            <a href="about.html#vision" class="dropdown-link">
+              <span class="dropdown-link-title">Our Vision</span>
+              <span class="dropdown-link-sub">Inclusive &amp; evolving digital ecosystem</span>
+            </a>
+            <a href="about.html#mission" class="dropdown-link">
+              <span class="dropdown-link-title">Our Mission</span>
+              <span class="dropdown-link-sub">Empowering real-world capability</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="nav-item nav-item-dropdown">
+          <a href="courses.html" class="nav-link" aria-haspopup="true">
+            Courses
+            <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </a>
+          <div class="nav-mega-menu">
+            <div class="mega-menu-body">
+              <div>
+                <div class="mega-menu-label">Explore By Category</div>
+                <div class="mega-categories-grid">
+                  <a href="courses.html?cat=aec" class="mega-cat-item">
+                    <div class="mega-cat-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg></div>
+                    <div>
+                      <div class="dropdown-link-title">AEC &amp; Interior Design</div>
+                      <div class="dropdown-link-sub">Revit BIM, AutoCAD, SketchUp, 3ds Max</div>
+                    </div>
+                  </a>
+                  <a href="courses.html?cat=cyber" class="mega-cat-item">
+                    <div class="mega-cat-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg></div>
+                    <div>
+                      <div class="dropdown-link-title">Cybersecurity</div>
+                      <div class="dropdown-link-sub">CEH, CPENT, SOC Analyst, Bug Bounty</div>
+                    </div>
+                  </a>
+                  <a href="courses.html?cat=arvr" class="mega-cat-item">
+                    <div class="mega-cat-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg></div>
+                    <div>
+                      <div class="dropdown-link-title">AR/VR &amp; Visualization</div>
+                      <div class="dropdown-link-sub">Unreal Engine, Unity 3D, D5 Render</div>
+                    </div>
+                  </a>
+                  <a href="courses.html?cat=btech" class="mega-cat-item">
+                    <div class="mega-cat-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line></svg></div>
+                    <div>
+                      <div class="dropdown-link-title">B.Tech Software</div>
+                      <div class="dropdown-link-sub">CostX, Planswift, Primavera P6, ETABS</div>
+                    </div>
+                  </a>
+                  <a href="csp.html" class="mega-cat-item">
+                    <div class="mega-cat-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></div>
+                    <div>
+                      <div class="dropdown-link-title">Curated Study (CSP)</div>
+                      <div class="dropdown-link-sub">Personalized structured study tracks</div>
+                    </div>
+                  </a>
+                  <a href="ctp.html" class="mega-cat-item">
+                    <div class="mega-cat-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg></div>
+                    <div>
+                      <div class="dropdown-link-title">Corporate Training (CTP)</div>
+                      <div class="dropdown-link-sub">Workforce &amp; institutional upskilling</div>
+                    </div>
+                  </a>
+                </div>
+              </div>
+              <div class="mega-featured-card">
+                <div>
+                  <span class="badge-tag" style="margin-bottom: 10px;">Featured Program</span>
+                  <h4 style="font-size: 1.05rem; color: var(--color-cloud-white); margin-bottom: 8px;">Interior Design + Internship</h4>
+                  <p style="font-size: 0.82rem; color: var(--color-slate-300); line-height: 1.5; margin-bottom: 14px;">6-Month hands-on studio immersion with real client briefs and guaranteed internship track.</p>
+                </div>
+                <a href="course-interior-design.html" class="btn btn-primary btn-sm btn-full">See the Program &rarr;</a>
+              </div>
+            </div>
+            <div class="mega-menu-footer">
+              <span>New batches every month &middot; Online, Offline &amp; Hybrid</span>
+              <a href="courses.html" style="color: var(--color-aqua); font-weight: 600;">Browse all courses &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="csp.html" class="nav-link" title="Curated Study Program">CSP</a>
+        </div>
+
+        <div class="nav-item">
+          <a href="ctp.html" class="nav-link" title="Corporate Training Program">CTP</a>
+        </div>
+
+        <div class="nav-item">
+          <a href="collaborations.html" class="nav-link">Collaborations</a>
+        </div>
+
+        <div class="nav-item nav-item-dropdown">
+          <a href="placements.html" class="nav-link" aria-haspopup="true">
+            Placements
+            <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </a>
+          <div class="nav-dropdown-menu">
+            <a href="placements.html#placements" class="dropdown-link">
+              <span class="dropdown-link-title">Placements</span>
+              <span class="dropdown-link-sub">Career readiness &amp; placement support</span>
+            </a>
+            <a href="placements.html#hiring-partners" class="dropdown-link">
+              <span class="dropdown-link-title">Hiring Partners</span>
+              <span class="dropdown-link-sub">Studios, tech firms &amp; recruiters</span>
+            </a>
+            <a href="placements.html#success-stories" class="dropdown-link">
+              <span class="dropdown-link-title">Success Stories</span>
+              <span class="dropdown-link-sub">Student reviews &amp; video testimonials</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="careers.html" class="nav-link">Careers</a>
+        </div>
+
+        <div class="nav-item">
+          <a href="resources.html" class="nav-link">Resources</a>
+        </div>
+
+        <div class="nav-item">
+          <a href="contact.html" class="nav-link">Contact Us</a>
+        </div>
       </nav>
+
       <div class="nav-actions">
-        <a href="contact.html" class="btn btn-primary btn-sm">Talk to SKILLSCAPE &rarr;</a>
-        <button class="hamburger-btn" id="mobileMenuToggle">
+        <button type="button" class="btn btn-primary btn-sm" data-enquire-course="General Enquiry">Enquire Now</button>
+        <button class="hamburger-btn" id="mobileMenuToggle" aria-label="Open Navigation Menu">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
         </button>
       </div>
@@ -39,27 +195,42 @@
 
   <!-- Mobile Drawer -->
   <div class="mobile-nav-overlay" id="mobileOverlay"></div>
-  <aside class="mobile-nav-drawer" id="mobileDrawer">
+  <aside class="mobile-nav-drawer" id="mobileDrawer" aria-label="Mobile Navigation Drawer">
     <div class="mobile-drawer-header">
-      <img src="images/Logo%20Landscape%20white.png" alt="SKILLSCAPE Logo" style="height: 38px;">
-      <button class="mobile-close-btn" id="mobileCloseBtn">
+      <img src="images/Logo%20Landscape%20white.png" alt="SKILLSCAPE Logo" style="height: 44px;">
+      <button class="mobile-close-btn" id="mobileCloseBtn" aria-label="Close menu">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
       </button>
     </div>
     <nav class="mobile-nav-links">
       <a href="index.html" class="mobile-nav-link">Home</a>
-      <a href="explore.html" class="mobile-nav-link">Explore</a>
+      <div class="mobile-nav-group">
+        <a href="about.html" class="mobile-nav-link" style="border-bottom: none;">About Us</a>
+        <div class="mobile-nav-sublist">
+          <a href="about.html#introduction" class="mobile-nav-sublink">Introduction</a>
+          <a href="about.html#vision" class="mobile-nav-sublink">Vision</a>
+          <a href="about.html#mission" class="mobile-nav-sublink">Mission</a>
+        </div>
+      </div>
       <a href="courses.html" class="mobile-nav-link">Courses</a>
-      <a href="career-paths.html" class="mobile-nav-link active">Career Paths</a>
-      <a href="workshops-events.html" class="mobile-nav-link">Workshops &amp; Events</a>
-      <a href="student-achievements.html" class="mobile-nav-link">Student Achievements</a>
+      <a href="csp.html" class="mobile-nav-link">CSP &mdash; Curated Study Program</a>
+      <a href="ctp.html" class="mobile-nav-link">CTP &mdash; Corporate Training Program</a>
+      <a href="collaborations.html" class="mobile-nav-link">Collaborations</a>
+      <div class="mobile-nav-group">
+        <a href="placements.html" class="mobile-nav-link" style="border-bottom: none;">Placements</a>
+        <div class="mobile-nav-sublist">
+          <a href="placements.html#placements" class="mobile-nav-sublink">Placements Overview</a>
+          <a href="placements.html#hiring-partners" class="mobile-nav-sublink">Hiring Partners</a>
+          <a href="placements.html#success-stories" class="mobile-nav-sublink">Success Stories &amp; Reviews</a>
+        </div>
+      </div>
+      <a href="careers.html" class="mobile-nav-link">Careers</a>
       <a href="resources.html" class="mobile-nav-link">Resources</a>
-      <a href="about.html" class="mobile-nav-link">About Us</a>
-      <a href="for-organizations.html" class="mobile-nav-link">For Organizations</a>
-      <a href="contact.html" class="mobile-nav-link">Contact</a>
+      <a href="contact.html" class="mobile-nav-link">Contact Us</a>
     </nav>
     <div class="mobile-drawer-footer">
-      <a href="contact.html" class="btn btn-primary btn-full">Talk to SKILLSCAPE &rarr;</a>
+      <a href="contact.html" class="btn btn-primary btn-full">Enquire Now &rarr;</a>
+      <a href="https://wa.me/916238683077?text=Hi%20SKILLSCAPE,%20I%20would%20like%20to%20enquire%20about%20your%20courses" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-action btn-full">Chat on WhatsApp</a>
     </div>
   </aside>
 
@@ -263,44 +434,110 @@
   <!-- Global Footer -->
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand-col">
+      <!-- Top Row: Contact | About SKILLSCAPE with Logo | Get Latest Updates -->
+      <div class="footer-top-grid">
+        <div>
           <img src="images/Logo%20Landscape%20white.png" alt="SKILLSCAPE Logo" class="footer-logo">
-          <div class="footer-tagline">LEARN. BUILD. GROW.</div>
-          <p class="footer-about-text">
-            SKILLSCAPE connects learning, technology, practical projects, career exploration, and industry exposure in Kerala, India.
-          </p>
-        </div>
-        <div>
-          <h4 class="footer-title">Navigation</h4>
-          <ul class="footer-links-list">
-            <li><a href="index.html" class="footer-link">Home</a></li>
-            <li><a href="explore.html" class="footer-link">Explore Pathways</a></li>
-            <li><a href="courses.html" class="footer-link">All Courses</a></li>
-            <li><a href="career-paths.html" class="footer-link">Career Paths</a></li>
-            <li><a href="workshops-events.html" class="footer-link">Workshops &amp; Events</a></li>
-            <li><a href="student-achievements.html" class="footer-link">Student Achievements</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="footer-title">Contact</h4>
           <div class="footer-contact-item">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-            <div><a href="tel:+916238683077" style="color: var(--color-cloud-white);">+91 62386 83077</a></div>
+            <a href="tel:+916238683077" style="color: var(--color-cloud-white); font-weight: 600;">+91 62386 83077</a>
           </div>
           <div class="footer-contact-item">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="M22 7l-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
-            <div><a href="mailto:skillscapelbg@gmail.com" style="color: var(--color-cloud-white);">skillscapelbg@gmail.com</a></div>
+            <a href="mailto:skillscapelbg@gmail.com" style="color: var(--color-cloud-white);">skillscapelbg@gmail.com</a>
+          </div>
+          <div class="footer-contact-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <span style="color: var(--color-slate-300);">Kerala, India</span>
           </div>
         </div>
+
         <div>
-          <h4 class="footer-title">Career Counseling</h4>
-          <p style="font-size: 0.9rem; color: var(--color-slate-400); margin-bottom: 12px;">Speak with our mentors to map your current background to the right skill path.</p>
-          <a href="contact.html?purpose=Career%20switch" class="btn btn-primary btn-sm">Book Career Session &rarr;</a>
+          <div class="footer-about-header">
+            <img src="images/Logo%20White%20option%20.png" alt="SKILLSCAPE Emblem" class="footer-about-logo-badge">
+            <h4 class="footer-title" style="margin-bottom: 0;">About SKILLSCAPE</h4>
+          </div>
+          <p class="footer-about-text" style="margin-bottom: 16px;">
+            SKILLSCAPE is a learning and technology platform helping individuals discover interests, learn practical skills, build real-world capabilities, and grow with emerging industry opportunities.
+          </p>
+          <div style="font-size: 0.76rem; font-weight: 700; letter-spacing: 0.08em; color: var(--color-slate-400); text-transform: uppercase; margin-bottom: 10px;">Follow Us On</div>
+          <div class="social-links-row" style="margin-top: 0;">
+            <a href="https://www.instagram.com/skillscape.learn.build.grow?dlrf=MW9oMWF4dmdhOGJyYQ==" target="_blank" rel="noopener noreferrer" class="social-link-btn" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="https://wa.me/916238683077" target="_blank" rel="noopener noreferrer" class="social-link-btn" aria-label="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Get Latest Updates</h4>
+          <p class="footer-about-text" style="margin-bottom: 12px;">
+            New batch announcements, workshop schedules, and career insights &mdash; straight to your inbox.
+          </p>
+          <form class="footer-newsletter-form">
+            <input type="email" class="footer-newsletter-input" placeholder="Enter your email" required aria-label="Email address for updates">
+            <button type="submit" class="btn btn-primary btn-sm">Subscribe</button>
+          </form>
         </div>
       </div>
+
+      <!-- 5-Column Quick Links Grid -->
+      <div class="footer-links-grid">
+        <div>
+          <h5 class="footer-col-heading">Quick Links</h5>
+          <ul class="footer-links-list">
+            <li><a href="courses.html" class="footer-link">Courses</a></li>
+            <li><a href="placements.html" class="footer-link">Placements</a></li>
+            <li><a href="placements.html#success-stories" class="footer-link">Student Reviews</a></li>
+            <li><a href="resources.html" class="footer-link">Resources</a></li>
+            <li><a href="contact.html" class="footer-link">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="footer-col-heading">Company</h5>
+          <ul class="footer-links-list">
+            <li><a href="about.html" class="footer-link">About Us</a></li>
+            <li><a href="collaborations.html" class="footer-link">Collaborations</a></li>
+            <li><a href="careers.html" class="footer-link">Careers</a></li>
+            <li><a href="privacy-policy.html" class="footer-link">Privacy Policy</a></li>
+            <li><a href="terms.html" class="footer-link">Terms &amp; Conditions</a></li>
+            <li><a href="refund-policy.html" class="footer-link">Refund Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="footer-col-heading">For Students</h5>
+          <ul class="footer-links-list">
+            <li><a href="csp.html" class="footer-link">Curated Study (CSP)</a></li>
+            <li><a href="courses.html" class="footer-link">Job-Oriented Courses</a></li>
+            <li><a href="career-paths.html" class="footer-link">Career Paths</a></li>
+            <li><a href="student-achievements.html" class="footer-link">Student Achievements</a></li>
+            <li><a href="explore.html" class="footer-link">Find Starting Point</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="footer-col-heading">For Business</h5>
+          <ul class="footer-links-list">
+            <li><a href="ctp.html" class="footer-link">Corporate Training (CTP)</a></li>
+            <li><a href="placements.html#hiring-partners" class="footer-link">Hiring Partners</a></li>
+            <li><a href="collaborations.html" class="footer-link">Industry Collaborations</a></li>
+            <li><a href="careers.html" class="footer-link">Trainer Opportunities</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="footer-col-heading">For Institutes</h5>
+          <ul class="footer-links-list">
+            <li><a href="for-organizations.html" class="footer-link">Campus Programs</a></li>
+            <li><a href="workshops-events.html" class="footer-link">Workshops &amp; Events</a></li>
+            <li><a href="ctp.html" class="footer-link">Faculty Training</a></li>
+            <li><a href="placements.html" class="footer-link">Placement Support</a></li>
+          </ul>
+        </div>
+      </div>
+
       <div class="footer-bottom">
-        <div>&copy; 2026 SKILLSCAPE. All Rights Reserved. Kerala, India.</div>
+        <div>&copy; 2026 SKILLSCAPE. Learn. Build. Grow. All Rights Reserved. Kerala, India.</div>
         <div class="footer-legal-links">
           <a href="privacy-policy.html">Privacy Policy</a>
           <a href="terms.html">Terms of Use</a>

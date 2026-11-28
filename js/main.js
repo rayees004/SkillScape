@@ -13,6 +13,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initAccordions();
   initBrochureModal();
   initContactForms();
+  initPartnerLogoCarousel();
+  initNewsletterForm();
 });
 
 // WhatsApp Phone Number from Brief
@@ -399,4 +401,69 @@ function showToast(message, type = 'info') {
     toast.style.transition = 'all 0.3s ease';
     setTimeout(() => toast.remove(), 300);
   }, 4000);
+}
+
+
+/**
+ * 9. Infinite Partner & Collaborator Logo Carousel
+ * Easily add, remove, or replace organisation logos below.
+ * When actual logo image files are ready, add `logoSrc: 'images/partners/...'`
+ * and it will automatically render the <img> instead of the monogram badge.
+ */
+const SKILLSCAPE_PARTNERS = [
+  { name: 'Kerala Tech Hub', category: 'Innovation Partner', abbr: 'KT', logoSrc: '' },
+  { name: 'ArchStudio Collective', category: 'AEC & BIM Partner', abbr: 'AS', logoSrc: '' },
+  { name: 'CyberShield Labs', category: 'Security Partner', abbr: 'CS', logoSrc: '' },
+  { name: 'Vertex Design Academy', category: 'Academic Institution', abbr: 'VD', logoSrc: '' },
+  { name: 'BuildCore Engineering', category: 'Industry Partner', abbr: 'BC', logoSrc: '' },
+  { name: 'SpatialXR Studios', category: 'AR/VR Collaborator', abbr: 'SX', logoSrc: '' },
+  { name: 'Malabar Institute of Tech', category: 'College Partner', abbr: 'MI', logoSrc: '' },
+  { name: 'NovaBIM Consultants', category: 'Hiring Partner', abbr: 'NB', logoSrc: '' },
+  { name: 'Apex Civil & Infra', category: 'Corporate Training', abbr: 'AC', logoSrc: '' },
+  { name: 'DesignGrid Interiors', category: 'Placement Partner', abbr: 'DG', logoSrc: '' }
+];
+
+function initPartnerLogoCarousel() {
+  const track = document.getElementById('partnerLogoTrack');
+  if (!track) return;
+
+  const renderPartnerCard = (partner) => {
+    const visual = partner.logoSrc
+      ? `<img src="${partner.logoSrc}" alt="${partner.name} logo" style="height:34px;width:auto;object-fit:contain;">`
+      : `<div class="partner-logo-mark">${partner.abbr}</div>`;
+
+    return `
+      <div class="partner-logo-card" title="${partner.name} - ${partner.category}">
+        ${visual}
+        <div>
+          <div class="partner-logo-name">${partner.name}</div>
+          <div class="partner-logo-type">${partner.category}</div>
+        </div>
+      </div>
+    `;
+  };
+
+  // Duplicate list twice for seamless infinite horizontal loop
+  const cardsHtml = SKILLSCAPE_PARTNERS.map(renderPartnerCard).join('');
+  track.innerHTML = cardsHtml + cardsHtml;
+}
+
+/**
+ * 10. Footer Newsletter Subscription
+ */
+function initNewsletterForm() {
+  const forms = document.querySelectorAll('.footer-newsletter-form');
+  forms.forEach(form => {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = form.querySelector('input[type="email"]');
+      const email = input ? input.value.trim() : '';
+      if (!email) {
+        showToast('Please enter a valid email address.', 'error');
+        return;
+      }
+      form.reset();
+      showToast(`Subscribed ${email} to SKILLSCAPE updates!`, 'success');
+    });
+  });
 }
